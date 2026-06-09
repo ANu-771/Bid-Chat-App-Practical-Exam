@@ -17,7 +17,7 @@
             </padding>
             <children>
                 <Button fx:id="disconnectButton" mnemonicParsing="false" onAction="#handleDisconnect" prefHeight="26.0" prefWidth="158.0" style="-fx-background-color: lightgreen; -fx-border-color: black; -fx-border-radius: 3;" text="Disconnect" />
-                <Label alignment="CENTER" prefWidth="760.0" style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;" text="Nimal" />
+                <Label alignment="CENTER" prefWidth="760.0" style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;" text="Client2" />
 
                 <TextArea fx:id="chatArea" editable="false" prefHeight="450.0" prefWidth="760.0" style="-fx-font-size: 14px;" wrapText="true" />
 
